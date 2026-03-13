@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pibble Clicker 🐶</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <header class="title-row">
+        <h1>Pibble Clicker</h1>
+        <p class="subtitle">Boop the pibble. Build the empire. Save every rescue pup.</p>
+      </header>
+
+      <section class="stats-grid" aria-label="Game stats">
+        <article class="stat-card">
+          <h2>Treats</h2>
+          <p id="treatCount" class="big-number">0</p>
+        </article>
+        <article class="stat-card">
+          <h2>Treats / Click</h2>
+          <p id="perClick">1</p>
+        </article>
+        <article class="stat-card">
+          <h2>Treats / Second</h2>
+          <p id="perSecond">0</p>
+        </article>
+        <article class="stat-card">
+          <h2>Rescued Pibbles</h2>
+          <p id="rescues">0</p>
+        </article>
+      </section>
+
+      <section class="center-stage">
+        <button id="pibbleButton" class="pibble-btn" aria-label="Boop pibble">
+          🐶
+          <span>BOOP</span>
+        </button>
+        <div class="meter-wrap">
+          <label for="frenzyMeter">Zoomies Meter</label>
+          <progress id="frenzyMeter" max="100" value="0"></progress>
+        </div>
+      </section>
+
+      <section class="columns">
+        <div class="panel">
+          <h2>Upgrades</h2>
+          <div id="upgradeList" class="list"></div>
+        </div>
+
+        <div class="panel">
+          <h2>Specials</h2>
+          <button id="frenzyBtn" class="special-btn">Activate Zoomies (100)</button>
+          <button id="rainBtn" class="special-btn">Treat Rain (cooldown)</button>
+          <button id="rescueBtn" class="special-btn">Rescue Run (cost 10k)</button>
+          <p id="specialInfo" class="hint"></p>
+        </div>
+
+        <div class="panel">
+          <h2>Achievements</h2>
+          <ul id="achievementList" class="achievement-list"></ul>
+          <h2>Event Log</h2>
+          <ul id="log" class="log"></ul>
+        </div>
+      </section>
+    </main>
+
+    <template id="upgradeTemplate">
+      <button class="upgrade-btn">
+        <span class="name"></span>
+        <span class="desc"></span>
+        <span class="cost"></span>
+      </button>
+    </template>
+
+    <script src="script.js"></script>
+  </body>
+</html>
